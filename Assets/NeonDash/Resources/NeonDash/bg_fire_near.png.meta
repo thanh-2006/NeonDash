@@ -1,0 +1,2496 @@
+fileFormatVersion: 2
+guid: 00ea1614d5f6c9b4f91f9f30054d6639
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6019240202364630730
+    second: bg_fire_near_0
+  - first:
+      213: -5898754194227883195
+    second: bg_fire_near_1
+  - first:
+      213: -4818565902451513288
+    second: bg_fire_near_2
+  - first:
+      213: 2167761101592025933
+    second: bg_fire_near_3
+  - first:
+      213: 9195666610540942936
+    second: bg_fire_near_4
+  - first:
+      213: 8725022342652252385
+    second: bg_fire_near_5
+  - first:
+      213: -1898104965876465282
+    second: bg_fire_near_6
+  - first:
+      213: 3478810277328985089
+    second: bg_fire_near_7
+  - first:
+      213: -4047230830613625686
+    second: bg_fire_near_8
+  - first:
+      213: 2342396434553803192
+    second: bg_fire_near_9
+  - first:
+      213: -7081624573532991789
+    second: bg_fire_near_10
+  - first:
+      213: 2497998444909504158
+    second: bg_fire_near_11
+  - first:
+      213: -2355364497117930848
+    second: bg_fire_near_12
+  - first:
+      213: -3878218466735184069
+    second: bg_fire_near_13
+  - first:
+      213: -8324862971462072692
+    second: bg_fire_near_14
+  - first:
+      213: 1410524878335491860
+    second: bg_fire_near_15
+  - first:
+      213: -4551865158429069896
+    second: bg_fire_near_16
+  - first:
+      213: -3974965234965569906
+    second: bg_fire_near_17
+  - first:
+      213: 3013235896300688722
+    second: bg_fire_near_18
+  - first:
+      213: -5847081238338822701
+    second: bg_fire_near_19
+  - first:
+      213: 4468498489255934737
+    second: bg_fire_near_20
+  - first:
+      213: 6563158508718098327
+    second: bg_fire_near_21
+  - first:
+      213: -3277386344571852539
+    second: bg_fire_near_22
+  - first:
+      213: 7016472196011042685
+    second: bg_fire_near_23
+  - first:
+      213: -7997034106671920748
+    second: bg_fire_near_24
+  - first:
+      213: -4565038318620344602
+    second: bg_fire_near_25
+  - first:
+      213: 2468446259296573754
+    second: bg_fire_near_26
+  - first:
+      213: 145250700022332044
+    second: bg_fire_near_27
+  - first:
+      213: 3519830915100874931
+    second: bg_fire_near_28
+  - first:
+      213: -3394302628958047380
+    second: bg_fire_near_29
+  - first:
+      213: -3812643363319855168
+    second: bg_fire_near_30
+  - first:
+      213: -5792263770853573430
+    second: bg_fire_near_31
+  - first:
+      213: -6248951640072714577
+    second: bg_fire_near_32
+  - first:
+      213: -7341873430409022765
+    second: bg_fire_near_33
+  - first:
+      213: 6918226455320612923
+    second: bg_fire_near_34
+  - first:
+      213: 846146872047871642
+    second: bg_fire_near_35
+  - first:
+      213: 8639017288927009880
+    second: bg_fire_near_36
+  - first:
+      213: -9073520539225345312
+    second: bg_fire_near_37
+  - first:
+      213: -2149623841555408933
+    second: bg_fire_near_38
+  - first:
+      213: -4428174304436463097
+    second: bg_fire_near_39
+  - first:
+      213: -8922082618448152076
+    second: bg_fire_near_40
+  - first:
+      213: -9131574852808602662
+    second: bg_fire_near_41
+  - first:
+      213: -1905697467984056085
+    second: bg_fire_near_42
+  - first:
+      213: 5389199975186287328
+    second: bg_fire_near_43
+  - first:
+      213: -1374772842276460509
+    second: bg_fire_near_44
+  - first:
+      213: -6718548984358221320
+    second: bg_fire_near_45
+  - first:
+      213: -5592907160702814053
+    second: bg_fire_near_46
+  - first:
+      213: -4333551964596123274
+    second: bg_fire_near_47
+  - first:
+      213: -8740377751689307953
+    second: bg_fire_near_48
+  - first:
+      213: 6218072303729795808
+    second: bg_fire_near_49
+  - first:
+      213: -8755909145314991526
+    second: bg_fire_near_50
+  - first:
+      213: 4168223736902489815
+    second: bg_fire_near_51
+  - first:
+      213: -3410408589091427006
+    second: bg_fire_near_52
+  - first:
+      213: 5165315094345715237
+    second: bg_fire_near_53
+  - first:
+      213: 7417281772736849580
+    second: bg_fire_near_54
+  - first:
+      213: 282972490994550219
+    second: bg_fire_near_55
+  - first:
+      213: -4626776133784873391
+    second: bg_fire_near_56
+  - first:
+      213: -7675755787476470015
+    second: bg_fire_near_57
+  - first:
+      213: -838621348235059049
+    second: bg_fire_near_58
+  - first:
+      213: 3482446154517652185
+    second: bg_fire_near_59
+  - first:
+      213: 2898738324840194146
+    second: bg_fire_near_60
+  - first:
+      213: -2050773410407962268
+    second: bg_fire_near_61
+  - first:
+      213: -8198939744586311433
+    second: bg_fire_near_62
+  - first:
+      213: 7387811816980316382
+    second: bg_fire_near_63
+  - first:
+      213: -2095519406784289633
+    second: bg_fire_near_64
+  - first:
+      213: 2027592434484973512
+    second: bg_fire_near_65
+  - first:
+      213: -7791881467566903777
+    second: bg_fire_near_66
+  - first:
+      213: 8897817354143839912
+    second: bg_fire_near_67
+  - first:
+      213: 5653592075135216779
+    second: bg_fire_near_68
+  - first:
+      213: -4835929663311766014
+    second: bg_fire_near_69
+  - first:
+      213: -5838857896408244050
+    second: bg_fire_near_70
+  - first:
+      213: -528458983762644406
+    second: bg_fire_near_71
+  - first:
+      213: 946641108320483170
+    second: bg_fire_near_72
+  - first:
+      213: 9030636966431790400
+    second: bg_fire_near_73
+  - first:
+      213: -6942742395667867523
+    second: bg_fire_near_74
+  - first:
+      213: 3213849033759180952
+    second: bg_fire_near_75
+  - first:
+      213: -3749815613296978034
+    second: bg_fire_near_76
+  - first:
+      213: -1923059120290748999
+    second: bg_fire_near_77
+  - first:
+      213: 6589655511404938378
+    second: bg_fire_near_78
+  - first:
+      213: -6407745280144271983
+    second: bg_fire_near_79
+  - first:
+      213: -7810553611251254766
+    second: bg_fire_near_80
+  - first:
+      213: 987761151717945692
+    second: bg_fire_near_81
+  - first:
+      213: 3519218800714009722
+    second: bg_fire_near_82
+  - first:
+      213: 5973288889560763104
+    second: bg_fire_near_83
+  - first:
+      213: -4697268078825626849
+    second: bg_fire_near_84
+  - first:
+      213: 5405037212998913263
+    second: bg_fire_near_85
+  - first:
+      213: -4576920275288834903
+    second: bg_fire_near_86
+  - first:
+      213: -2917977449845476028
+    second: bg_fire_near_87
+  - first:
+      213: 8212520268507117372
+    second: bg_fire_near_88
+  - first:
+      213: 6197362585767225625
+    second: bg_fire_near_89
+  - first:
+      213: -5719688702204353976
+    second: bg_fire_near_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_fire_near_0
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 509
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6b1bf9213a88350800000000000000
+      internalID: 6019240202364630730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_1
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 515
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54393b3305a632ea0800000000000000
+      internalID: -5898754194227883195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_2
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 508
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838619177d3012db0800000000000000
+      internalID: -4818565902451513288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_3
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 510
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b5d429c3f651e10800000000000000
+      internalID: 2167761101592025933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_4
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 512
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8569632cf029d9f70800000000000000
+      internalID: 9195666610540942936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_5
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 503
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0522fe791851970800000000000000
+      internalID: 8725022342652252385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_6
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 499
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e714782179398a5e0800000000000000
+      internalID: -1898104965876465282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_7
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 492
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c1c250487374030800000000000000
+      internalID: 3478810277328985089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_8
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 492
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa40441b00955d7c0800000000000000
+      internalID: -4047230830613625686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_9
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 498
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b198bc852dd18020800000000000000
+      internalID: 2342396434553803192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_10
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 501
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de83ed68f309bd90800000000000000
+      internalID: -7081624573532991789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_11
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 503
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e962f46c95caaa220800000000000000
+      internalID: 2497998444909504158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 493
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa18b81870105fd0800000000000000
+      internalID: -2355364497117930848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 482
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37a3e82adccd2ac0800000000000000
+      internalID: -3878218466735184069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_14
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 479
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8643360c35287c80800000000000000
+      internalID: -8324862971462072692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_15
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 480
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fb90057e0339310800000000000000
+      internalID: 1410524878335491860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_16
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 475
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdab5651c684d0c0800000000000000
+      internalID: -4551865158429069896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_17
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 473
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e9957dd2616d8c0800000000000000
+      internalID: -3974965234965569906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_18
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 479
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2555577351a21d920800000000000000
+      internalID: 3013235896300688722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_19
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 472
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd96f7c79efadea0800000000000000
+      internalID: -5847081238338822701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_20
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 470
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b387b63bb430e30800000000000000
+      internalID: 4468498489255934737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_21
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 481
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79789bcf3e5051b50800000000000000
+      internalID: 6563158508718098327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_22
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 471
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5092414eb726482d0800000000000000
+      internalID: -3277386344571852539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77a4a399448f5160800000000000000
+      internalID: 7016472196011042685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_24
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 463
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499032f99d3d40190800000000000000
+      internalID: -7997034106671920748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_25
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 464
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee7698f5d9b5a0c0800000000000000
+      internalID: -4565038318620344602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_26
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 467
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3993806bcea14220800000000000000
+      internalID: 2468446259296573754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_27
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 454
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a353afdb8040200800000000000000
+      internalID: 145250700022332044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_28
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 463
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b896048193f8d030800000000000000
+      internalID: 3519830915100874931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_29
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 448
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63f7c42eb305e0d0800000000000000
+      internalID: -3394302628958047380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_30
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 450
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7c112bf05c61bc0800000000000000
+      internalID: -3812643363319855168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_31
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 443
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc78e40acebd9fa0800000000000000
+      internalID: -5792263770853573430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_32
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 452
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa60fda77934749a0800000000000000
+      internalID: -6248951640072714577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_33
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 444
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d27792930d6c1a90800000000000000
+      internalID: -7341873430409022765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_34
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 437
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3058198e4a720060800000000000000
+      internalID: 6918226455320612923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_35
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 451
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96a838d81e1ebb00800000000000000
+      internalID: 846146872047871642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_36
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 422
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cd3fae374f3e770800000000000000
+      internalID: 8639017288927009880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_37
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 428
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e23345a421641280800000000000000
+      internalID: -9073520539225345312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_38
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 427
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7116b51800b22e0800000000000000
+      internalID: -2149623841555408933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_39
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 433
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a5d8c7ee6fb82c0800000000000000
+      internalID: -4428174304436463097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_40
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 436
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9f5b631256e2480800000000000000
+      internalID: -8922082618448152076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_41
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 438
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb04727d01264180800000000000000
+      internalID: -9131574852808602662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_42
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 428
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0f27bef3a9d85e0800000000000000
+      internalID: -1905697467984056085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_43
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 424
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eac58003d84aca40800000000000000
+      internalID: 5389199975186287328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_44
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 417
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328e1414263dbece0800000000000000
+      internalID: -1374772842276460509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_45
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 417
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9444d8b4be2c2a0800000000000000
+      internalID: -6718548984358221320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_46
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 420
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98f190e1900262b0800000000000000
+      internalID: -5592907160702814053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_47
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 417
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6794d86c2712cd3c0800000000000000
+      internalID: -4333551964596123274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_48
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 416
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8d4db4eb0f3b680800000000000000
+      internalID: -8740377751689307953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_49
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 420
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e26283c0d70b4650800000000000000
+      internalID: 6218072303729795808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_50
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 408
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52e7ebe503cc7680800000000000000
+      internalID: -8755909145314991526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_51
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 407
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d69c6e876188d930800000000000000
+      internalID: 4168223736902489815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_52
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 409
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24da344157bcba0d0800000000000000
+      internalID: -3410408589091427006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_53
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 385
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e807716b2eea740800000000000000
+      internalID: 5165315094345715237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_54
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 382
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6a5fe497a7fe660800000000000000
+      internalID: 7417281772736849580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_55
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 383
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc500f63bf15de300800000000000000
+      internalID: 282972490994550219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_56
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 392
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1565f7abe936acfb0800000000000000
+      internalID: -4626776133784873391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_57
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 381
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107f0d877cc3a7590800000000000000
+      internalID: -7675755787476470015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_58
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 393
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790e365b35e9c54f0800000000000000
+      internalID: -838621348235059049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_59
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 383
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d22375a352245030800000000000000
+      internalID: 3482446154517652185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_60
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 380
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26029e4f5236a3820800000000000000
+      internalID: 2898738324840194146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_61
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 383
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46921ddd2703a83e0800000000000000
+      internalID: -2050773410407962268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_62
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 384
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8d91dfdb3873e80800000000000000
+      internalID: -8198939744586311433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_63
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 368
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed08b8a84b7c68660800000000000000
+      internalID: 7387811816980316382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_64
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 376
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f946faab3383be2e0800000000000000
+      internalID: -2095519406784289633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_65
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 377
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf0fb69394732c10800000000000000
+      internalID: 2027592434484973512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_66
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 382
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ea9b1a61dadd390800000000000000
+      internalID: -7791881467566903777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_67
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 372
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6bc0eadb56b7b70800000000000000
+      internalID: 8897817354143839912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_68
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 377
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ce56fc908957e40800000000000000
+      internalID: 5653592075135216779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_69
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 375
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e1783d79353ecb0800000000000000
+      internalID: -4835929663311766014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_70
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 375
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea02a96cda538fea0800000000000000
+      internalID: -5838857896408244050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_71
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 371
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42b67aaa598aa8f0800000000000000
+      internalID: -528458983762644406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_72
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 359
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267793f8215232d00800000000000000
+      internalID: 946641108320483170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_73
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 353
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0459daf7974435d70800000000000000
+      internalID: 9030636966431790400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_74
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 355
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d781c2b439c66af90800000000000000
+      internalID: -6942742395667867523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_75
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 361
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898c2f22ba2e99c20800000000000000
+      internalID: 3213849033759180952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_76
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 341
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87583c219af5fbc0800000000000000
+      internalID: -3749815613296978034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_77
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 345
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5aefc3bebef45e0800000000000000
+      internalID: -1923059120290748999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_78
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 344
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a848c7d26c8237b50800000000000000
+      internalID: 6589655511404938378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_79
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 345
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19590dd0e9d1317a0800000000000000
+      internalID: -6407745280144271983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_80
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 349
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a79366fd65b9390800000000000000
+      internalID: -7810553611251254766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_81
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 335
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51341bb88b35bd00800000000000000
+      internalID: 987761151717945692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_82
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 337
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c4f678ad6c6d030800000000000000
+      internalID: 3519218800714009722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_83
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 323
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea8e03e89265e250800000000000000
+      internalID: 5973288889560763104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_84
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 338
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1321dac193ffceb0800000000000000
+      internalID: -4697268078825626849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_85
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 336
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec419645bc820b40800000000000000
+      internalID: 5405037212998913263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_86
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 324
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac302a52438b70c0800000000000000
+      internalID: -4576920275288834903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_87
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 327
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4453c5f28f24187d0800000000000000
+      internalID: -2917977449845476028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_88
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 323
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37ff032cabb8f170800000000000000
+      internalID: 8212520268507117372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_89
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 328
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919a3fccf64710650800000000000000
+      internalID: 6197362585767225625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_fire_near_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8426b47fd659f90b0800000000000000
+      internalID: -5719688702204353976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_fire_near_0: 6019240202364630730
+      bg_fire_near_1: -5898754194227883195
+      bg_fire_near_10: -7081624573532991789
+      bg_fire_near_11: 2497998444909504158
+      bg_fire_near_12: -2355364497117930848
+      bg_fire_near_13: -3878218466735184069
+      bg_fire_near_14: -8324862971462072692
+      bg_fire_near_15: 1410524878335491860
+      bg_fire_near_16: -4551865158429069896
+      bg_fire_near_17: -3974965234965569906
+      bg_fire_near_18: 3013235896300688722
+      bg_fire_near_19: -5847081238338822701
+      bg_fire_near_2: -4818565902451513288
+      bg_fire_near_20: 4468498489255934737
+      bg_fire_near_21: 6563158508718098327
+      bg_fire_near_22: -3277386344571852539
+      bg_fire_near_23: 7016472196011042685
+      bg_fire_near_24: -7997034106671920748
+      bg_fire_near_25: -4565038318620344602
+      bg_fire_near_26: 2468446259296573754
+      bg_fire_near_27: 145250700022332044
+      bg_fire_near_28: 3519830915100874931
+      bg_fire_near_29: -3394302628958047380
+      bg_fire_near_3: 2167761101592025933
+      bg_fire_near_30: -3812643363319855168
+      bg_fire_near_31: -5792263770853573430
+      bg_fire_near_32: -6248951640072714577
+      bg_fire_near_33: -7341873430409022765
+      bg_fire_near_34: 6918226455320612923
+      bg_fire_near_35: 846146872047871642
+      bg_fire_near_36: 8639017288927009880
+      bg_fire_near_37: -9073520539225345312
+      bg_fire_near_38: -2149623841555408933
+      bg_fire_near_39: -4428174304436463097
+      bg_fire_near_4: 9195666610540942936
+      bg_fire_near_40: -8922082618448152076
+      bg_fire_near_41: -9131574852808602662
+      bg_fire_near_42: -1905697467984056085
+      bg_fire_near_43: 5389199975186287328
+      bg_fire_near_44: -1374772842276460509
+      bg_fire_near_45: -6718548984358221320
+      bg_fire_near_46: -5592907160702814053
+      bg_fire_near_47: -4333551964596123274
+      bg_fire_near_48: -8740377751689307953
+      bg_fire_near_49: 6218072303729795808
+      bg_fire_near_5: 8725022342652252385
+      bg_fire_near_50: -8755909145314991526
+      bg_fire_near_51: 4168223736902489815
+      bg_fire_near_52: -3410408589091427006
+      bg_fire_near_53: 5165315094345715237
+      bg_fire_near_54: 7417281772736849580
+      bg_fire_near_55: 282972490994550219
+      bg_fire_near_56: -4626776133784873391
+      bg_fire_near_57: -7675755787476470015
+      bg_fire_near_58: -838621348235059049
+      bg_fire_near_59: 3482446154517652185
+      bg_fire_near_6: -1898104965876465282
+      bg_fire_near_60: 2898738324840194146
+      bg_fire_near_61: -2050773410407962268
+      bg_fire_near_62: -8198939744586311433
+      bg_fire_near_63: 7387811816980316382
+      bg_fire_near_64: -2095519406784289633
+      bg_fire_near_65: 2027592434484973512
+      bg_fire_near_66: -7791881467566903777
+      bg_fire_near_67: 8897817354143839912
+      bg_fire_near_68: 5653592075135216779
+      bg_fire_near_69: -4835929663311766014
+      bg_fire_near_7: 3478810277328985089
+      bg_fire_near_70: -5838857896408244050
+      bg_fire_near_71: -528458983762644406
+      bg_fire_near_72: 946641108320483170
+      bg_fire_near_73: 9030636966431790400
+      bg_fire_near_74: -6942742395667867523
+      bg_fire_near_75: 3213849033759180952
+      bg_fire_near_76: -3749815613296978034
+      bg_fire_near_77: -1923059120290748999
+      bg_fire_near_78: 6589655511404938378
+      bg_fire_near_79: -6407745280144271983
+      bg_fire_near_8: -4047230830613625686
+      bg_fire_near_80: -7810553611251254766
+      bg_fire_near_81: 987761151717945692
+      bg_fire_near_82: 3519218800714009722
+      bg_fire_near_83: 5973288889560763104
+      bg_fire_near_84: -4697268078825626849
+      bg_fire_near_85: 5405037212998913263
+      bg_fire_near_86: -4576920275288834903
+      bg_fire_near_87: -2917977449845476028
+      bg_fire_near_88: 8212520268507117372
+      bg_fire_near_89: 6197362585767225625
+      bg_fire_near_9: 2342396434553803192
+      bg_fire_near_90: -5719688702204353976
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
